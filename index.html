@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BUILDPRO | Строительная компания</title>
+
+    <meta name="description" content="BuildPro — современная строительная компания">
+    <meta name="theme-color" content="#111111">
+
+    <meta property="og:title" content="BUILDPRO — Строительная компания">
+    <meta property="og:description" content="Строим объекты, которыми гордятся поколения">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <!-- Дополнительный премиум-стиль -->
+<style>
+    /* Плавный скролл для всего сайта */
+    html {
+        scroll-behavior: smooth;
+    }
+    
+    /* Картинки в проектах с затемнением */
+    .project-item img {
+        filter: brightness(0.9) saturate(1.1);
+        transition: all 0.7s;
+    }
+    
+    .project-item:hover img {
+        filter: brightness(1.05) saturate(1.2);
+    }
+</style>
+</head>
+
+<body>
+
+<header id="header">
+    <div class="container">
+        <div class="logo">BUILD<span>PRO</span></div>
+
+        <a href="tel:+79001234567" class="header-phone">+7 (900) 123-45-67</a>
+
+        <nav>
+            <a href="#home" class="nav-link active">Главная</a>
+            <a href="#about" class="nav-link">О нас</a>
+            <a href="#services" class="nav-link">Услуги</a>
+            <a href="#calculator" class="nav-link">Калькулятор</a>
+            <a href="#projects" class="nav-link">Проекты</a>
+            <a href="#reviews" class="nav-link">Отзывы</a>
+            <a href="#contacts" class="nav-link">Контакты</a>
+        </nav>
+
+        <div class="menu-btn" id="menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</header>
+<section class="hero" id="home">
+    <div class="container hero-container">
+        <div class="hero-text">
+            <h4>СТРОИТЕЛЬНАЯ КОМПАНИЯ</h4>
+            <h1>Строим объекты, которыми гордятся поколения</h1>
+            <p>Полный цикл строительства домов и коммерческих объектов.</p>
+            <div class="hero-buttons">
+                <a href="#calculator" class="btn">Рассчитать стоимость</a>
+                <a href="#projects" class="btn-outline">Наши проекты</a>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-down">↓</div>
+</section>
+
+<!-- ===== ABOUT — КОМПАКТНАЯ ВЕРСИЯ ===== -->
+<section class="about reveal" id="about">
+    <div class="container">
+        <div class="about-grid">
+            
+            <!-- ===== КАРТИНКА ===== -->
+            <div class="about-image">
+                <img src="img/about.jpg" alt="О компании BuildPro">
+                <div class="about-image-badge">
+                    <span>🏗️ 15 лет</span>
+                </div>
+            </div>
+
+            <!-- ===== ТЕКСТ ===== -->
+            <div class="about-text">
+                <span class="about-tag">О компании</span>
+                <h2>BuildPro — <br>строим с 2011 года</h2>
+                <p class="about-desc">
+                    Мы — команда профессионалов, которая создает объекты, 
+                    которыми гордятся поколения. Полный цикл строительства: 
+                    от проекта до сдачи под ключ.
+                </p>
+
+                <!-- ===== СТАТИСТИКА ===== -->
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="15">0</span>
+                        <span class="stat-label">Лет опыта</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="300">0</span>
+                        <span class="stat-label">Проектов</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="120">0</span>
+                        <span class="stat-label">Сотрудников</span>
+                    </div>
+                </div>
+
+                <a href="#services" class="btn btn-primary about-btn">Наши услуги →</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- ===== SERVICES ===== -->
+<section class="services reveal" id="services">
+    <div class="container">
+        <div class="section-head">
+            <h2>Услуги</h2>
+            <p>Полный цикл строительных работ под ключ</p>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <div class="icon">🏠</div>
+                <h3>Строительство домов</h3>
+                <p>Проектирование и строительство частных домов под ключ.</p>
+                <a href="#contacts" class="service-link">Подробнее →</a>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">🏢</div>
+                <h3>Коммерческие объекты</h3>
+                <p>Офисы, склады, торговые помещения любой сложности.</p>
+                <a href="#contacts" class="service-link">Подробнее →</a>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">🛠️</div>
+                <h3>Ремонт и отделка</h3>
+                <p>Капитальный и дизайнерский ремонт квартир и домов.</p>
+                <a href="#contacts" class="service-link">Подробнее →</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===== CALCULATOR ===== -->
+<section class="calculator reveal" id="calculator">
+    <div class="container">
+        <div class="section-head">
+            <h2>💰 Калькулятор стоимости</h2>
+            <p>Рассчитайте примерную стоимость вашего проекта за 30 секунд</p>
+        </div>
+
+        <div class="calculator-grid">
+            <!-- ===== ЛЕВАЯ ЧАСТЬ — ФОРМА ===== -->
+            <div class="calculator-form">
+                
+                <!-- Тип объекта -->
+                <div class="form-group">
+                    <label>🏗️ Тип объекта</label>
+                    <select id="calc-type">
+                        <option value="house">Частный дом</option>
+                        <option value="commercial">Коммерческий объект</option>
+                        <option value="renovation">Ремонт и отделка</option>
+                    </select>
+                </div>
+
+                <!-- Площадь -->
+                <div class="form-group">
+                    <label>📐 Площадь: <span id="calc-area-label">150</span> м²</label>
+                    <input type="range" id="calc-area" min="30" max="1000" value="150">
+                    <div class="range-labels">
+                        <span>30 м²</span>
+                        <span>1000 м²</span>
+                    </div>
+                </div>
+
+                <!-- Класс материалов -->
+                <div class="form-group">
+                    <label>🧱 Класс материалов</label>
+                    <div class="material-buttons">
+                        <button class="material-btn" data-value="economy">Эконом</button>
+                        <button class="material-btn active" data-value="standard">Стандарт</button>
+                        <button class="material-btn" data-value="premium">Премиум</button>
+                    </div>
+                </div>
+
+                <!-- Сроки -->
+                <div class="form-group">
+                    <label>⏱️ Сроки: <span id="calc-time-label">6</span> мес.</label>
+                    <input type="range" id="calc-time" min="2" max="24" value="6">
+                    <div class="range-labels">
+                        <span>2 мес.</span>
+                        <span>24 мес.</span>
+                    </div>
+                </div>
+
+                <!-- Кнопка рассчета -->
+                <button class="btn btn-primary calc-submit" id="calc-btn">
+                    🚀 Рассчитать стоимость
+                </button>
+
+                <p class="form-note">* Точная стоимость рассчитывается после консультации</p>
+            </div>
+
+            <!-- ===== ПРАВАЯ ЧАСТЬ — РЕЗУЛЬТАТ ===== -->
+            <div class="calculator-result">
+                <div class="result-header">
+                    <span class="result-icon">🏆</span>
+                    <h3>Итоговая смета</h3>
+                </div>
+
+                <!-- Основная цена -->
+                <div class="result-price-container">
+                    <span class="result-price" id="calc-result">0</span>
+                    <span class="currency">₽</span>
+                </div>
+
+                <!-- Детализация -->
+                <div class="result-details">
+                    <div class="detail-item">
+                        <span class="detail-label">💰 Материалы</span>
+                        <span class="detail-value" id="detail-materials">0 ₽</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">👷 Работы</span>
+                        <span class="detail-value" id="detail-work">0 ₽</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">📦 Доставка</span>
+                        <span class="detail-value" id="detail-delivery">0 ₽</span>
+                    </div>
+                </div>
+
+                <!-- Скидка -->
+                <div class="result-discount" id="result-discount" style="display:none;">
+                    🎁 Скидка за объём: <span id="discount-value">-0 ₽</span>
+                </div>
+
+                <!-- Итого -->
+                <div class="result-total">
+                    <span>Итого с НДС</span>
+                    <span class="total-price" id="calc-total">0 ₽</span>
+                </div>
+
+                <a href="#contacts" class="btn btn-primary result-btn">📩 Получить точную смету</a>
+                <p class="result-note">* Окончательная цена зависит от проекта</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="projects reveal" id="projects">
+    <div class="container">
+        <h2>Наши проекты</h2>
+        <p class="projects-sub">Реализованные объекты, которыми мы гордимся</p>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="house">Дома</button>
+            <button class="filter-btn" data-filter="commercial">Коммерция</button>
+            <button class="filter-btn" data-filter="renovation">Ремонт</button>
+        </div>
+
+        <div class="projects-grid">
+            <!-- ===== КАРТИНКИ ЕСТЬ, ОФОРМЛЕНИЕ КРАСИВОЕ ===== -->
+            
+            <div class="project-item" data-category="house">
+                <div class="project-image-wrapper">
+                    <img src="img/project1.jpg" alt="Коттедж в Подмосковье">
+                    <div class="project-overlay">
+                        <span class="project-icon">🏗️</span>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h4>Коттедж в Подмосковье</h4>
+                    <p>350 м², 2 этажа</p>
+                    <span class="project-tag">Дом</span>
+                </div>
+            </div>
+
+            <div class="project-item" data-category="commercial">
+                <div class="project-image-wrapper">
+                    <img src="img/project2.jpg" alt="Бизнес-центр">
+                    <div class="project-overlay">
+                        <span class="project-icon">🏢</span>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h4>Бизнес-центр</h4>
+                    <p>1200 м², 4 этажа</p>
+                    <span class="project-tag">Коммерция</span>
+                </div>
+            </div>
+
+            <div class="project-item" data-category="renovation">
+                <div class="project-image-wrapper">
+                    <img src="img/project3.jpg" alt="Дизайнерский ремонт">
+                    <div class="project-overlay">
+                        <span class="project-icon">🛠️</span>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h4>Дизайнерский ремонт</h4>
+                    <p>120 м², квартира</p>
+                    <span class="project-tag">Ремонт</span>
+                </div>
+            </div>
+
+            <div class="project-item" data-category="house">
+                <div class="project-image-wrapper">
+                    <img src="img/project4.jpg" alt="Загородный дом">
+                    <div class="project-overlay">
+                        <span class="project-icon">🏡</span>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h4>Загородный дом</h4>
+                    <p>250 м², 1 этаж</p>
+                    <span class="project-tag">Дом</span>
+                </div>
+            </div>
+
+            <div class="project-item" data-category="commercial">
+                <div class="project-image-wrapper">
+                    <img src="img/project5.jpg" alt="Торговый центр">
+                    <div class="project-overlay">
+                        <span class="project-icon">🏬</span>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h4>Торговый центр</h4>
+                    <p>2000 м², 2 этажа</p>
+                    <span class="project-tag">Коммерция</span>
+                </div>
+            </div>
+
+            <div class="project-item" data-category="renovation">
+                <div class="project-image-wrapper">
+                    <img src="img/project6.jpg" alt="Капитальный ремонт">
+                    <div class="project-overlay">
+                        <span class="project-icon">🔧</span>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h4>Капитальный ремонт</h4>
+                    <p>80 м², офис</p>
+                    <span class="project-tag">Ремонт</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== REVIEWS ===== -->
+<section class="reviews reveal" id="reviews">
+    <div class="container">
+        <div class="section-head">
+            <h2>Отзывы клиентов</h2>
+            <p>Более 500 довольных клиентов выбрали нас</p>
+        </div>
+
+        <div class="reviews-slider">
+            <div class="reviews-track" id="reviews-track">
+                <!-- ===== 22 ОТЗЫВА ===== -->
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"BuildPro построили наш дом в срок. Качество отличное, все пожелания учтены. Рекомендую!"</p>
+                    <div class="review-author">
+                        <strong>Александр</strong>
+                        <span>Коттедж в Подмосковье</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Сделали ремонт в офисе. Быстро, качественно, без лишней грязи. Спасибо команде!"</p>
+                    <div class="review-author">
+                        <strong>Екатерина</strong>
+                        <span>Офис в Москве</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Строили коммерческий объект. Все договоренности соблюдены, бюджет сохранен. Профи!"</p>
+                    <div class="review-author">
+                        <strong>Дмитрий</strong>
+                        <span>Бизнес-центр</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Очень доволен работой BuildPro. Сделали все быстро и качественно. Буду рекомендовать друзьям!"</p>
+                    <div class="review-author">
+                        <strong>Игорь</strong>
+                        <span>Загородный дом</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Спасибо за качественный ремонт квартиры. Все сделано с душой и вниманием к деталям!"</p>
+                    <div class="review-author">
+                        <strong>Мария</strong>
+                        <span>Квартира в Москве</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Строили дом по индивидуальному проекту. Результат превзошел ожидания. Спасибо большое!"</p>
+                    <div class="review-author">
+                        <strong>Сергей</strong>
+                        <span>Частный дом</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Профессиональный подход к каждому этапу строительства. Рекомендую всем своим знакомым!"</p>
+                    <div class="review-author">
+                        <strong>Анна</strong>
+                        <span>Загородный дом</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Отличная компания! Сделали ремонт в офисе за 3 недели. Все аккуратно и красиво."</p>
+                    <div class="review-author">
+                        <strong>Павел</strong>
+                        <span>Офисное помещение</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Строили коттедж для семьи. Всё сделано качественно, с учетом всех наших пожеланий."</p>
+                    <div class="review-author">
+                        <strong>Ольга</strong>
+                        <span>Коттедж в Подмосковье</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Лучшая строительная компания! Работают быстро, четко, всегда на связи. Очень рекомендую!"</p>
+                    <div class="review-author">
+                        <strong>Михаил</strong>
+                        <span>Строительство дома</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Сделали дизайнерский ремонт в новой квартире. Просто вау! Все пожелания учтены."</p>
+                    <div class="review-author">
+                        <strong>Елена</strong>
+                        <span>Квартира в центре</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Строили складское помещение. Все выполнено в срок и с высоким качеством. Спасибо!"</p>
+                    <div class="review-author">
+                        <strong>Андрей</strong>
+                        <span>Складской комплекс</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Спасибо за строительство дома мечты! Всё сделано с любовью и профессионализмом."</p>
+                    <div class="review-author">
+                        <strong>Татьяна</strong>
+                        <span>Загородный дом</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Компания BuildPro - это профессионалы с большой буквы. Строили коммерческий объект - без нареканий."</p>
+                    <div class="review-author">
+                        <strong>Владимир</strong>
+                        <span>Торговый центр</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Ремонт в загородном доме сделали просто идеально. Спасибо всей команде!"</p>
+                    <div class="review-author">
+                        <strong>Наталья</strong>
+                        <span>Загородный дом</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Быстро, качественно, недорого - это про BuildPro. Строили коттедж, всё супер!"</p>
+                    <div class="review-author">
+                        <strong>Константин</strong>
+                        <span>Коттедж в Подмосковье</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Отличная компания! Всё сделали быстро и с высоким качеством. Спасибо большое!"</p>
+                    <div class="review-author">
+                        <strong>Юлия</strong>
+                        <span>Квартира в Москве</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Строили офисное здание под ключ. Компания справилась на отлично. Рекомендую!"</p>
+                    <div class="review-author">
+                        <strong>Алексей</strong>
+                        <span>Бизнес-центр</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Работаем с BuildPro уже 5 лет. Всегда качественно, всегда в срок. Надежные партнеры!"</p>
+                    <div class="review-author">
+                        <strong>Максим</strong>
+                        <span>Коттеджный поселок</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Спасибо за ремонт в новостройке. Всё сделано красиво и качественно. Будем еще заказывать!"</p>
+                    <div class="review-author">
+                        <strong>Ирина</strong>
+                        <span>Новостройка</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Строили загородный дом для родителей. Спасибо за чуткое отношение и высочайший профессионализм!"</p>
+                    <div class="review-author">
+                        <strong>Денис</strong>
+                        <span>Дом для родителей</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Лучшие строители! Сделали ремонт в квартире за 2 недели. Качество отличное!"</p>
+                    <div class="review-author">
+                        <strong>Светлана</strong>
+                        <span>Квартира</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-controls">
+                <button class="slider-btn" id="prev-btn">←</button>
+                <button class="slider-btn" id="next-btn">→</button>
+            </div>
+            
+            <!-- Индикаторы страниц -->
+            <div class="slider-dots" id="slider-dots"></div>
+        </div>
+    </div>
+</section>
+
+<section class="cta" id="contacts">
+    <div class="container">
+        <h2>Готовы обсудить ваш проект?</h2>
+        <p>Мы помогаем реализовать проекты любой сложности — от частных домов до коммерческих зданий.</p>
+        <form class="contact-form" id="contact-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <input type="text" id="form-name" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="form-phone" placeholder="+7 (___) ___-__-__" required>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <input type="email" id="form-email" placeholder="Email (необязательно)">
+                </div>
+                <div class="form-group">
+                    <input type="text" id="form-message" placeholder="Краткое описание проекта">
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Отправить заявку</button>
+            <p class="form-note">* Мы перезвоним вам в течение 15 минут</p>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+
+            <!-- ЛЕВАЯ КОЛОНКА -->
+            <div class="footer-brand">
+                <div class="logo">BUILD<span>PRO</span></div>
+                <p class="footer-slogan">Строительная компания полного цикла</p>
+                <a href="tel:+79001234567" class="footer-phone">+7 (900) 123-45-67</a>
+            </div>
+
+            <!-- ЦЕНТР -->
+            <div class="footer-contacts">
+                <h4>КОНТАКТЫ</h4>
+                <p><a href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+                <p><a href="mailto:info@buildpro.ru">info@buildpro.ru</a></p>
+                <p>Москва, ул. Строительная, 1</p>
+            </div>
+
+            <!-- ПРАВО -->
+            <div class="footer-nav">
+                <h4>НАВИГАЦИЯ</h4>
+                <p><a href="#home">Главная</a></p>
+                <p><a href="#about">О нас</a></p>
+                <p><a href="#services">Услуги</a></p>
+                <p><a href="#calculator">Калькулятор</a></p>
+                <p><a href="#projects">Проекты</a></p>
+                <p><a href="#reviews">Отзывы</a></p>
+                <p><a href="#contacts">Контакты</a></p>
+            </div>
+
+        </div>
+
+        <!-- ===== ИКОНКИ В ОТДЕЛЬНОЙ СТРОКЕ ===== -->
+        <div class="footer-socials-bottom">
+            <a href="https://t.me/wake77" target="_blank" rel="noopener noreferrer" class="footer-social-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+            </a>
+            <!-- VK (новая, ровная) -->
+<a href="https://vk.com/bimbim_777" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="VK">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+        <path d="M21.5 0h-19A2.5 2.5 0 0 0 0 2.5v19A2.5 2.5 0 0 0 2.5 24h19a2.5 2.5 0 0 0 2.5-2.5v-19A2.5 2.5 0 0 0 21.5 0zm-1.8 17.7h-2.4c-.8 0-1.1-.5-1.8-1.2-.9-.9-1.3-1-1.9-.9-.7.1-.8.8-.8 1.3 0 .4-.2 1-.8 1h-1.9c-1.6 0-3.2-1.1-4.4-2.6-1.6-2-2.4-4.6-2.4-5.2 0-.3.2-.5.6-.5h2.4c.4 0 .6.2.7.5.7 1.5 1.7 3.5 2.5 3.5.5 0 .7-.3.7-.9V9.4c0-.9-.5-1.3-1-1.5-.3-.1.1-.4.2-.5.5-.3 1.1-.5 1.8-.5h.7c.9 0 1 .2 1 .9v4.2c0 .4.2.7.5.7.5 0 .8-.3 1.2-.9 1.1-1.5 1.7-3.7 1.9-4.8.1-.3.3-.5.7-.5h2.2c.6 0 .8.2.6.6-.7 2.8-2.5 5.3-4.1 6.6-.2.1-.3.2-.1.4 1 .9 1.9 2 2.5 2.8.6.8.5 1.2-.5 1.2z"/>
+    </svg>
+</a>
+            <a href="https://wa.me/89951999429" target="_blank" rel="noopener noreferrer" class="footer-social-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+            </a>
+        </div>
+
+        <!-- КОПИРАЙТ -->
+        <div class="copyright">
+            <p>© 2026 BUILDPRO. Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+<button id="to-top" class="to-top-btn">↑</button>
+
+<div class="lightbox" id="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-img" src="" alt="Увеличенное изображение">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
